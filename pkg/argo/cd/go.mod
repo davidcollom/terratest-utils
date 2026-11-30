@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/argoproj/argo-cd/v3 v3.6.0-rc2
-	github.com/davidcollom/terratest-utils/pkg/utils v0.0.0
+	github.com/davidcollom/terratest-utils/pkg/utils v0.1.3
 	github.com/gruntwork-io/terratest/modules/core/v2 v2.0.0
 	github.com/gruntwork-io/terratest/modules/k8s/v2 v2.0.0
 	github.com/stretchr/testify v1.12.1
@@ -25,5 +25,3 @@ require (
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/net v0.62.0 // indirect
 )
-
-replace github.com/davidcollom/terratest-utils/pkg/utils => ../../utils
